@@ -1,0 +1,89 @@
+<-- This is a simple survey form created using HTML. It includes various input types such as text, email, number, dropdown, radio buttons, checkboxes, and a textarea for additional comments. The form is designed to collect feedback from students about their learning preferences and skills. The form elements are labeled appropriately for better accessibility and user experience.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Survey Form</title>
+</head>
+<body>
+
+    <h1 id="title">Student Feedback Survey</h1>
+
+    <p id="description">
+        Please fill out this survey form to share your feedback and suggestions.
+    </p>
+
+    <form id="survey-form">
+
+        <label id="name-label" for="name">Name:</label><br>
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            required>
+        <br><br>
+
+        <label id="email-label" for="email">Email:</label><br>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            required>
+        <br><br>
+
+        <label id="number-label" for="number">Age:</label><br>
+        <input
+            type="number"
+            id="number"
+            name="age"
+            placeholder="Enter your age"
+            min="10"
+            max="100">
+        <br><br>
+
+        <label for="dropdown">Choose your favorite subject:</label><br>
+        <select id="dropdown" name="subject">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+        </select>
+        <br><br>
+
+        <p>Choose your learning mode:</p>
+
+        <input type="radio" id="online" name="learning-mode" value="online">
+        <label for="online">Online</label><br>
+
+        <input type="radio" id="offline" name="learning-mode" value="offline">
+        <label for="offline">Offline</label>
+        <br><br>
+
+        <p>Select the technologies you know:</p>
+
+        <input type="checkbox" id="html" name="skills" value="html">
+        <label for="html">HTML</label><br>
+
+        <input type="checkbox" id="css" name="skills" value="css">
+        <label for="css">CSS</label><br>
+
+        <input type="checkbox" id="js" name="skills" value="javascript">
+        <label for="js">JavaScript</label>
+        <br><br>
+
+        <label for="comments">Additional Comments:</label><br>
+        <textarea
+            id="comments"
+            name="comments"
+            rows="5"
+            cols="30"
+            placeholder="Write your comments here..."></textarea>
+        <br><br>
+
+        <button id="submit" type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
